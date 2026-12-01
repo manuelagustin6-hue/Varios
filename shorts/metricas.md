@@ -163,3 +163,15 @@ Comparar a los 7 días: vistas promedio, porcentaje visto completo y likes por v
 
 - Al menos el 78 % de las vistas es de América Latina; España y Estados Unidos suman 5,8 %. Argentina y México juntos pasan la mitad.
 - Consecuencia: el ingreso por mil vistas queda en la parte baja del rango estimado en la evaluación. También respalda probar primero historias de Argentina y México.
+
+## Revisión 5 — TikTok por video (1/12/2026)
+
+| Video | Duración | Vistas | Tiempo medio | Lo vio completo | Me gusta | Seguidores |
+|---|---|---|---|---|---|---|
+| 012 Google (publicado 20/11) | 40,2 s | 2.623 | 13,0 s (32 %) | 39,3 % | 193 (7,4 %) | 3 |
+| 014 GameStop (publicado 29/11, programado, sin música) | 52,9 s | 337 | 13,3 s (25 %) | 13,9 % | 15 (4,5 %) | 0 |
+
+- El tiempo medio en segundos es casi igual; lo que cambia es cuánta gente termina el video (39 % contra 14 %).
+- TikTok avisa que en GameStop la retención a los 5 segundos bajó 8,6 %.
+- Los Shorts programados en vacaciones rondan las 400–500 vistas. Muestra chica: GameStop tenía dos días.
+- Hipótesis (sin comprobar): pesan la duración (40 s contra 53 s), la complejidad del tema y la falta de música. Para la prueba posterior a las vacaciones: videos de 30 a 40 s y una sola idea por video.
