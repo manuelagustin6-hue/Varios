@@ -175,3 +175,5 @@ Comparar a los 7 días: vistas promedio, porcentaje visto completo y likes por v
 - TikTok avisa que en GameStop la retención a los 5 segundos bajó 8,6 %.
 - Los Shorts programados en vacaciones rondan las 400–500 vistas. Muestra chica: GameStop tenía dos días.
 - Hipótesis (sin comprobar): pesan la duración (40 s contra 53 s), la complejidad del tema y la falta de música. Para la prueba posterior a las vacaciones: videos de 30 a 40 s y una sola idea por video.
+
+**Más vistos en TikTok al 1/12:** 012 Google 2,6K (20/11) · 013 Jordan 1,9K (23/11) · 011 IKEA 937 (22/11) · 016 WhatsApp 900 (25/11) · 003 logo de Nike (20/11, sin cifra a la vista). Los cuatro primeros se subieron a mano (con música); los programados a las 20:00 sin música rondan las 400–500. Coincidencia sin comprobar: hay que separar el efecto de la música del efecto del tema.
